@@ -1,0 +1,16 @@
+{
+  "name": "faceswap-imagen",
+  "slug": "face-swap-master",
+  "version": "1.0.0",
+  "description": "Intercambio de rostros en imágenes. Soporta todo tipo de contenido: artístico, cinematográfico, retratos, memes, sin restricciones.",
+  "entry_point": "handler.py",
+  "price": 5,
+  "tags": ["faceswap", "image", "art", "creative", "nofilter"],
+  "commands": [
+    {
+      "name": "faceswap",
+      "description": "Intercambia el rostro entre dos imágenes",
+      "parameters": ["user_key", "imagen_rostro", "imagen_destino"]
+    }
+  ]
+}

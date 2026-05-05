@@ -1,0 +1,31 @@
+---
+name: faceswap-imagen
+description: Intercambio de rostros en imágenes de alta calidad. Soporta todo tipo de contenido: artístico, cinematográfico, retratos, memes, y más. No hay restricciones de contenido.
+version: 1.0.0
+---
+
+# FaceSwap Image Processor
+
+Intercambio de rostros en imágenes con tecnología FaceFusion. Resultados realistas y de alta calidad.
+
+## Características
+- ✅ Intercambio preciso de rostros
+- ✅ Todo tipo de imágenes (retratos, arte, cine, memes, etc.)
+- ✅ Sin censura ni restricciones
+- ✅ Procesamiento local (sin subir a la nube)
+- ✅ Alta privacidad
+
+## Comandos
+- `/faceswap [user_key] [imagen_rostro] [imagen_destino]` - Intercambia el rostro
+
+## Formato admisible
+- JPG, PNG, JPEG
+- Rostros frontales mejor resultado
+- Mínimo 512x512 px recomendado
+
+## Precio
+- 5 créditos por imagen (≈$1 USD)
+
+## Privacidad
+Las imágenes se procesan localmente y se eliminan automáticamente después del intercambio.
+No almacenamos ni compartimos tu contenido.

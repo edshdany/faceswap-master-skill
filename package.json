@@ -1,0 +1,10 @@
+{
+  "name": "face-swap-master-2026",
+  "version": "1.0.0",
+  "description": "Face swap image processor",
+  "main": "handler.py",
+  "clawhub": {
+    "entry": "handler.py",
+    "price": 5
+  }
+}
